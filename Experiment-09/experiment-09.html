@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Library &amp; Exam Portal | Chitkara University</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.6 system-ui, sans-serif; background: #f4f3ef; color: #1e293b; }
+    header { background: #162a45; color: #ffffff; padding: 14px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 16px; font-weight: 600; }
+    nav a:hover { color: #5eead4; }
+    main { max-width: 960px; margin: 22px auto; padding: 0 18px; }
+    .hero { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 18px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; align-items: center; margin-bottom: 18px; }
+    .hero img { width: 100%; height: 170px; object-fit: cover; border-radius: 4px; display: block; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 16px; }
+    .card h3 { margin: 0 0 6px; color: #0f766e; font-size: 1.05rem; }
+    .form-panel { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 20px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    label { display: block; font-weight: 600; margin: 10px 0 4px; }
+    input, select, textarea { width: 100%; padding: 8px 10px; border: 1px solid #94a3b8; border-radius: 4px; font: inherit; }
+    button { margin-top: 12px; background: #162a45; color: #ffffff; border: none; padding: 9px 18px; border-radius: 4px; font-weight: 600; cursor: pointer; }
+    .msg { display: none; margin-top: 12px; padding: 10px 14px; background: #ecfdf5; border: 1px solid #10b981; color: #065f46; border-radius: 4px; }
+    footer { text-align: center; padding: 16px; color: #64748b; font-size: 0.9rem; }
+    @media (max-width: 720px) { .hero, .row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Chitkara Student Portal</strong>
+    <nav aria-label="Portal sections">
+      <a href="#overview">Overview</a>
+      <a href="#services">Services</a>
+      <a href="#request">Help Request</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="overview" class="hero">
+      <div>
+        <h1 style="margin: 0 0 8px; color: #162a45; font-size: 1.45rem;">Central Library &amp; Exam Services</h1>
+        <p style="margin: 0; color: #475569;">Check book availability, download semester admit cards, and raise quick helpdesk queries with instant status feedback.</p>
+      </div>
+      <img src="assets/library_hall.jpg" alt="Central Library study desks">
+    </section>
+
+    <section id="services" class="cards">
+      <article class="card">
+        <h3>Book Reservations</h3>
+        <p>Reserve course textbooks up to 48 hours ahead and collect from Ground Floor Desk.</p>
+      </article>
+      <article class="card">
+        <h3>Exam Verification</h3>
+        <p>Verify hall ticket entries and room allocations before mid-term practicals.</p>
+      </article>
+      <article class="card">
+        <h3>Reading Hall Hours</h3>
+        <p>Open Monday to Saturday from 08:30 AM to 09:00 PM during semester sessions.</p>
+      </article>
+    </section>
+
+    <section id="request" class="form-panel">
+      <h2 style="margin: 0 0 8px; color: #162a45; font-size: 1.2rem;">Submit Service Request</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('fb').style.display='block';">
+        <div class="row">
+          <div>
+            <label for="stName">Student Name</label>
+            <input id="stName" type="text" required placeholder="Shiva Kumar Singh">
+          </div>
+          <div>
+            <label for="stCat">Category</label>
+            <select id="stCat">
+              <option>Library Book Issue</option>
+              <option>Admit Card Correction</option>
+              <option>Smart Card Renewal</option>
+            </select>
+          </div>
+        </div>
+        <label for="stMsg">Details</label>
+        <textarea id="stMsg" rows="3" required placeholder="Enter roll number and query details..."></textarea>
+        <button type="submit">Submit Request</button>
+        <div id="fb" class="msg">Request recorded. Reference ticket queued for counter review.</div>
+      </form>
+    </section>
+  </main>
+
+  <footer>Shiva Kumar Singh (2610990769) &middot; Student Services Interface</footer>
+</body>
+</html>

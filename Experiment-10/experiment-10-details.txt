@@ -1,0 +1,4 @@
+Exp 10: Accessible Support Portal
+Student: Shiva Kumar Singh | 2610990769
+
+Updated the campus helpdesk layout in experiment-10.html with accessibility fixes: added a keyboard skip link, aria-label on navigation, high-contrast colors, visible amber focus outlines, descriptive image alt text, aria-describedby helper hints, and an aria-live status message.

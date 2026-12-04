@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Campus Helpdesk | Chitkara University</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.6 system-ui, sans-serif; background: #ffffff; color: #1e293b; }
+    .skip-link { position: absolute; left: -9999px; }
+    .skip-link:focus { position: fixed; left: 12px; top: 12px; background: #0f766e; color: #ffffff; padding: 8px 14px; border-radius: 4px; z-index: 100; }
+    header { background: #162a45; color: #ffffff; padding: 16px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    nav a { color: #ffffff; text-decoration: none; margin-left: 16px; font-weight: 600; }
+    a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    main { max-width: 920px; margin: 24px auto; padding: 0 18px; }
+    .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 22px; }
+    figure { margin: 0; border: 1px solid #cbd5e1; border-radius: 6px; overflow: hidden; background: #f8fafc; }
+    figure img { width: 100%; height: 170px; object-fit: cover; display: block; }
+    figcaption { padding: 8px 12px; font-size: 0.88rem; color: #334155; }
+    form { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 20px; }
+    label { display: block; font-weight: 600; margin: 12px 0 4px; }
+    input, select, textarea { width: 100%; padding: 8px 10px; border: 1px solid #64748b; border-radius: 4px; font: inherit; }
+    small { display: block; color: #475569; margin-top: 3px; }
+    button { margin-top: 14px; background: #0f766e; color: #ffffff; border: none; padding: 10px 20px; border-radius: 4px; font-weight: 600; cursor: pointer; }
+    .status-msg { margin-top: 12px; color: #065f46; font-weight: 600; }
+    footer { background: #f1f5f9; border-top: 1px solid #cbd5e1; padding: 16px 24px; text-align: center; color: #475569; margin-top: 28px; }
+    @media (max-width: 700px) { .gallery { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <strong>Accessible Student Support Portal</strong>
+    <nav aria-label="Primary navigation">
+      <a href="#campus-desks">Support Desks</a>
+      <a href="#support-form">Submit Ticket</a>
+      <a href="#footer-info">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1 style="color: #162a45;">Campus Accessibility &amp; Support Helpdesk</h1>
+    <p>Built with landmark navigation, high-contrast colors, keyboard focus rings, descriptive alt attributes, and explicit form helper hints.</p>
+
+    <section id="campus-desks" aria-labelledby="desks-title">
+      <h2 id="desks-title" style="color: #162a45;">Campus Support Locations</h2>
+      <div class="gallery">
+        <figure>
+          <img src="assets/campus_walkway.jpg" alt="Shaded pedestrian walkway leading to the main administrative block at Chitkara University">
+          <figcaption>Main Administrative Walkway (Wheelchair Accessible Ramp Entry)</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/computer_lab.jpg" alt="Rows of desktop workstations inside Turing Block computer lab">
+          <figcaption>Turing Block Assistive Workstation Desk</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="support-form" aria-labelledby="form-title">
+      <h2 id="form-title" style="color: #162a45;">Accessible Ticket Submission</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('liveStatus').textContent='Support ticket logged successfully for review.';">
+        <label for="rollNo">University Roll Number</label>
+        <input id="rollNo" type="text" required pattern="[0-9]{10}" aria-describedby="rollHelp" placeholder="2610990769">
+        <small id="rollHelp">Enter your 10-digit student ID shown on your university card.</small>
+
+        <label for="deskType">Helpdesk Counter</label>
+        <select id="deskType">
+          <option>Hostel &amp; Wi-Fi Maintenance</option>
+          <option>Library &amp; Exam Accommodation</option>
+          <option>Scholarship &amp; Transport Pass</option>
+        </select>
+
+        <label for="issueText">Issue Description</label>
+        <textarea id="issueText" rows="3" required aria-describedby="issueHelp"></textarea>
+        <small id="issueHelp">Include block name and preferred contact hours.</small>
+
+        <button type="submit">Log Support Request</button>
+        <p id="liveStatus" class="status-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer id="footer-info">
+    Chitkara University Student Support &middot; Shiva Kumar Singh (2610990769)
+  </footer>
+</body>
+</html>
