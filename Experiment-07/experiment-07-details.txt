@@ -1,0 +1,4 @@
+Exp 07: HTML5 Form Validation
+Student: Shiva Kumar Singh (2610990769) | Subject: 26CSE0106
+
+In experiment-07.html I updated the hackathon registration form with browser-side HTML5 validation: readonly institution code, required fields, 10-digit regex pattern on the roll number, email/url checks, number range (1-4), and date min/max limits.

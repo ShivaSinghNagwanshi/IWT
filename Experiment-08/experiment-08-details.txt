@@ -1,0 +1,4 @@
+Experiment 08 - Meta Tags, Favicon & Course Page SEO
+Shiva Kumar Singh | Roll No: 2610990769
+
+Built experiment-08.html as an online overview page for 26CSE0106. Added description, keywords, author, robots, and Open Graph meta tags in the head along with favicon.ico, semantic sections, and two campus photos.

@@ -1,0 +1,6 @@
+Experiment 06 - Student Registration Form
+Shiva Kumar Singh | 2610990769 | B.E. CSE
+
+Source: experiment-06.html
+
+Put together a campus club registration form split into two fieldsets. Covered text, email, and password inputs, a programme dropdown, radio buttons for hostel/day scholar, club checkboxes, a textarea, and submit/reset buttons.

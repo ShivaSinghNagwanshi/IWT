@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hackathon Registration &amp; Validation | Chitkara University</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; font: 15px/1.55 system-ui, sans-serif; background: #f4f3ef; color: #1e293b; }
+    .box { max-width: 680px; margin: 0 auto; background: #ffffff; border: 1px solid #cbd5e1; border-top: 5px solid #0f766e; border-radius: 6px; padding: 22px 26px; }
+    fieldset { border: 1px solid #cbd5e1; border-radius: 6px; padding: 14px 16px; margin-bottom: 16px; }
+    legend { font-weight: 700; color: #162a45; padding: 0 6px; }
+    label { display: block; font-weight: 600; margin: 10px 0 4px; }
+    input, select { width: 100%; padding: 8px 10px; border: 1px solid #94a3b8; border-radius: 4px; font: inherit; }
+    input:invalid { border-color: #cbd5e1; }
+    input:focus:invalid { border-color: #b45309; outline: 2px solid #fde68a; }
+    small { color: #64748b; display: block; margin-top: 2px; }
+    button { background: #0f766e; color: #ffffff; border: none; padding: 10px 20px; border-radius: 4px; font-weight: 600; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1 style="margin: 0 0 4px; color: #162a45; font-size: 1.45rem;">Campus Hackathon Verification Form</h1>
+    <p style="margin: 0 0 16px; color: #475569;">All fields enforce native HTML5 client-side constraints before submission.</p>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Identity &amp; Contact</legend>
+        <label for="inst">Institution Code</label>
+        <input type="text" id="inst" name="inst" value="CUIET-PB-2026" readonly>
+
+        <label for="fullname">Student Full Name</label>
+        <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="50" placeholder="Shiva Kumar Singh">
+
+        <label for="roll">University Roll Number</label>
+        <input type="text" id="roll" name="roll" required pattern="[0-9]{10}" maxlength="10" placeholder="2610990769">
+        <small>Must contain exactly 10 numeric digits.</small>
+
+        <label for="email">Chitkara Email</label>
+        <input type="email" id="email" name="email" required placeholder="shiva0769.becse26@chitkara.edu.in">
+      </fieldset>
+
+      <fieldset>
+        <legend>Hackathon Track &amp; Links</legend>
+        <label for="teamsize">Team Size (1 to 4)</label>
+        <input type="number" id="teamsize" name="teamsize" required min="1" max="4" value="3">
+
+        <label for="slot">Preferred Evaluation Slot</label>
+        <input type="date" id="slot" name="slot" required min="2026-10-01" max="2026-12-31">
+        <small>Window: Oct 1, 2026 to Dec 31, 2026.</small>
+
+        <label for="repo">GitHub Repository URL</label>
+        <input type="url" id="repo" name="repo" required placeholder="https://github.com/shivasinghnagwanshi/IWT">
+
+        <label for="pin">Team Passcode (6-16 chars)</label>
+        <input type="password" id="pin" name="pin" required minlength="6" maxlength="16">
+      </fieldset>
+
+      <button type="submit">Validate &amp; Submit Entry</button>
+    </form>
+  </div>
+</body>
+</html>
