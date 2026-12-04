@@ -1,0 +1,5 @@
+Experiment 01 - Client-Server Architecture and HTTP Inspection
+Shiva Kumar Singh | Roll No: 2610990769 | 26CSE0106
+
+Wrote down my lab notes in experiment-01-client-server-architecture.md covering how a browser talks to a web server over DNS, TCP/TLS, and HTTP.
+Ran Python's built-in http.server on port 8000 and watched the Network tab in Chrome DevTools to log a 200 OK page load, response headers, and a 404 on a missing URL.

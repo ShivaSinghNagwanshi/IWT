@@ -1,0 +1,7 @@
+Practical 2: Personal Academic Profile Page
+Name: Shiva Kumar Singh (2610990769)
+Course: 26CSE0106 - Introduction to Web Technologies
+
+File: experiment-02.html
+
+Built a basic profile webpage with HTML5 structure, headings (h1 to h3), formatting tags (em, mark, u, abbr, del, ins, sub, sup), a blockquote, and jump links to sections, email, GitHub, and MDN docs.
