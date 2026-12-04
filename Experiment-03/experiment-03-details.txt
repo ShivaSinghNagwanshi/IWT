@@ -1,0 +1,4 @@
+Exp 03 - Semantic HTML5 Department Page
+Student: Shiva Kumar Singh, 2610990769 (1st Year B.E. CSE)
+
+For experiment-03.html I made a CSE department page using header, nav, main, section, article, aside, and footer tags instead of plain divs. Included two lab photos from assets/ inside figure tags and a sidebar for October department notices.

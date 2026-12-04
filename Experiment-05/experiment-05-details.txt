@@ -1,0 +1,4 @@
+IWT Experiment 05 - College Event Media Page
+Submitted by: Shiva Kumar Singh | 2610990769
+
+Created an event page (experiment-05.html) for the October 2026 Tech Symposium with a banner image, three highlight photos in a responsive grid, an audio clip (campus_audio.wav), an MP4 teaser video with poster image, and a short schedule table.

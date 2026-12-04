@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department of CSE | Chitkara University</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.6 system-ui, sans-serif; background: #f4f3ef; color: #1e293b; }
+    header { background: #162a45; color: #ffffff; padding: 20px 24px; border-bottom: 4px solid #0f766e; }
+    nav { background: #ffffff; border-bottom: 1px solid #cbd5e1; padding: 10px 24px; }
+    nav a { margin-right: 16px; color: #162a45; text-decoration: none; font-weight: 600; }
+    nav a:hover { color: #0f766e; }
+    main { max-width: 980px; margin: 22px auto; padding: 0 18px; display: grid; grid-template-columns: 2fr 1fr; gap: 18px; }
+    section, aside { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 16px 18px; margin-bottom: 16px; }
+    h2 { margin: 0 0 10px; color: #162a45; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; font-size: 1.15rem; }
+    article { padding: 8px 0; border-bottom: 1px dashed #e2e8f0; }
+    article:last-child { border-bottom: none; }
+    .labs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    figure { margin: 0; border: 1px solid #e2e8f0; border-radius: 4px; overflow: hidden; }
+    figure img { width: 100%; height: 140px; object-fit: cover; display: block; }
+    figcaption { padding: 6px 8px; font-size: 0.85rem; color: #475569; }
+    footer { background: #162a45; color: #e2e8f0; padding: 16px 24px; margin-top: 24px; font-size: 0.9rem; }
+    @media (max-width: 760px) { main, .labs { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="margin: 0 0 4px; font-size: 1.55rem;">Department of Computer Science &amp; Engineering</h1>
+    <p style="margin: 0; color: #cbd5e1;">Chitkara University Institute of Engineering &amp; Technology, Punjab</p>
+  </header>
+
+  <nav aria-label="Department sections">
+    <a href="#programmes">Programmes</a>
+    <a href="#research">Research</a>
+    <a href="#facilities">Labs</a>
+    <a href="#notices">Notices</a>
+  </nav>
+
+  <main>
+    <div>
+      <section id="programmes">
+        <h2>Academic Programmes</h2>
+        <article>
+          <h3 style="margin: 0 0 4px; color: #0f766e;">B.E. Computer Science &amp; Engineering</h3>
+          <p style="margin: 0;">Four-year degree covering data structures, operating systems, computer networks, and web development.</p>
+        </article>
+        <article>
+          <h3 style="margin: 0 0 4px; color: #0f766e;">Honours Specializations</h3>
+          <p style="margin: 0;">Track electives in Cloud Infrastructure, Applied AI, and Full-Stack Web Architecture.</p>
+        </article>
+      </section>
+
+      <section id="research">
+        <h2>Student Research Groups</h2>
+        <article>
+          <h3 style="margin: 0 0 4px; color: #0f766e;">Embedded &amp; IoT Club</h3>
+          <p style="margin: 0;">Weekly hardware debugging and sensor telemetry workshops in Turing Block.</p>
+        </article>
+        <article>
+          <h3 style="margin: 0 0 4px; color: #0f766e;">Web Standards Circle</h3>
+          <p style="margin: 0;">Accessible frontend workshops and peer code reviews for first-year cohorts.</p>
+        </article>
+      </section>
+
+      <section id="facilities">
+        <h2>Computing Laboratories</h2>
+        <div class="labs">
+          <figure>
+            <img src="assets/computer_lab.jpg" alt="Students working inside CSE programming lab">
+            <figcaption>Turing Block Programming Lab</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/robotics_workshop.jpg" alt="Hardware workshop table">
+            <figcaption>IoT &amp; Embedded Systems Bench</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+
+    <aside id="notices">
+      <h2>Department Notices</h2>
+      <p><strong>Oct 08, 2026:</strong> Web Tech practical batch slots published outside Turing Lab 3.</p>
+      <p><strong>Oct 15, 2026:</strong> Autumn Tech Symposium registrations open for 1st-year teams.</p>
+      <p><strong>Oct 26, 2026:</strong> Mid-semester mini project wireframes due in lab session.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <address style="font-style: normal;">Turing Block, Chitkara University, Rajpura, Punjab</address>
+    <div>&copy; 2026 Department of CSE &middot; Shiva Kumar Singh (2610990769)</div>
+  </footer>
+</body>
+</html>

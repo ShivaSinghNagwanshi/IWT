@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annual Tech Symposium 2026 | Chitkara University</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.6 system-ui, sans-serif; background: #f4f3ef; color: #1e293b; padding: 24px 16px; }
+    .wrap { max-width: 940px; margin: 0 auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 24px; }
+    header { border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 16px; }
+    .banner { width: 100%; height: auto; border-radius: 6px; border: 1px solid #e2e8f0; display: block; }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0; }
+    figure { margin: 0; border: 1px solid #e2e8f0; border-radius: 4px; overflow: hidden; }
+    figure img { width: 100%; height: 145px; object-fit: cover; display: block; }
+    figcaption { padding: 6px 8px; font-size: 0.85rem; color: #475569; }
+    .media-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 14px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+    th { background: #162a45; color: #ffffff; }
+    @media (max-width: 720px) { .gallery, .media-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 style="margin: 0 0 4px; color: #162a45;">Annual Tech Symposium 2026</h1>
+      <p style="margin: 0; color: #475569;"><time datetime="2026-10-15">15 October 2026</time> &middot; Exploretorium Hall, Chitkara University</p>
+    </header>
+
+    <figure>
+      <img class="banner" src="assets/event_banner.png" alt="Students gathered at the tech symposium auditorium">
+      <figcaption>Main keynote hall prepared for student demonstrations and hardware demos.</figcaption>
+    </figure>
+
+    <h2>Event Highlights</h2>
+    <div class="gallery">
+      <figure>
+        <img src="assets/auditorium_talk.jpg" alt="Faculty speaker addressing engineering students">
+        <figcaption>Morning Engineering Keynote</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/hackathon_team.jpg" alt="Student team building web prototype">
+        <figcaption>24-Hour Web Build Sprint</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/robotics_workshop.jpg" alt="Microcontroller robotics workbench">
+        <figcaption>Embedded Hardware Demos</figcaption>
+      </figure>
+    </div>
+
+    <div class="media-row">
+      <section>
+        <h2>Audio Announcement</h2>
+        <audio controls preload="metadata" style="width: 100%;">
+          <source src="assets/campus_audio.wav" type="audio/wav">
+          Audio element not supported by your browser.
+        </audio>
+      </section>
+      <section>
+        <h2>Event Teaser Video</h2>
+        <video controls width="420" height="220" poster="assets/event_banner.png" preload="metadata" style="width: 100%; height: auto; border-radius: 4px;">
+          <source src="assets/event_video.mp4" type="video/mp4">
+          Video element not supported by your browser.
+        </video>
+      </section>
+    </div>
+
+    <h2>Schedule</h2>
+    <table>
+      <thead>
+        <tr><th>Time</th><th>Session</th><th>Venue</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>09:30 AM</td><td>Check-in &amp; Opening Keynote</td><td>Exploretorium</td></tr>
+        <tr><td>11:00 AM</td><td>Web Design &amp; Debugging Sprint</td><td>Turing Labs 1-3</td></tr>
+        <tr><td>02:30 PM</td><td>Robotics Prototype Expo</td><td>Central Courtyard</td></tr>
+      </tbody>
+    </table>
+
+    <footer style="margin-top: 18px; color: #64748b; font-size: 0.9rem;">
+      Event Media Portal &middot; Shiva Kumar Singh (2610990769)
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+Experiment 04: Syllabus and Course Info Page
+Shiva Kumar Singh (Roll No. 2610990769) | 26CSE0106
+
+File: experiment-04.html
+
+Used ordered and nested unordered lists to lay out the 26CSE0106 units, plus a table with thead, tbody, and tfoot showing the 90 total contact hours and grading weights. Added quick jump links at the top.
