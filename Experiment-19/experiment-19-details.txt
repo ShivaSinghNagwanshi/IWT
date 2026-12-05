@@ -1,0 +1,4 @@
+Experiment 19: Bootstrap Components Student Portal
+Name: Shiva Kumar Singh (2610990769)
+
+Built a multi-component interface in experiment-19.html using a collapsible Bootstrap navbar, three service cards with images and buttons, a grid form, and an alert banner that shows after submission.

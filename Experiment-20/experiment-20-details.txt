@@ -1,0 +1,6 @@
+Exp 20 - Debugging & Validating HTML5/CSS3
+Shiva Kumar Singh | Roll No: 2610990769
+
+Files: baseline/experiment-20-initial.html, experiment-20.html, experiment-20-notes.md
+
+Fixed the broken initial version in baseline/ using DevTools: added missing DOCTYPE and viewport meta, fixed the misspelled CSS color property and missing semicolon, replaced rigid 450px floats with CSS Grid, closed open tags, and repaired broken navigation links.
