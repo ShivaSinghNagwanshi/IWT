@@ -1,0 +1,4 @@
+Experiment 13 - CSS Box Model Product Cards
+Shiva Kumar Singh (2610990769) | 26CSE0106
+
+Created six campus gear cards in experiment-13.html (keyboard, mouse, USB-C hub, laptop sleeve, bottle, and notebook) using box-sizing: border-box, borders, rounded corners, padding, and grid gap spacing.

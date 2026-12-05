@@ -1,0 +1,6 @@
+Experiment 11 - Inline, Internal, and External CSS
+Shiva Kumar Singh (2610990769) | 26CSE0106
+
+Files: experiment-11.html, experiment-11.css
+
+Styled a Central Library bulletin page using all three CSS levels: inline styles on the header, internal style rules for headings and the book table, and an external stylesheet (experiment-11.css) for typography, layout width, and the footer.

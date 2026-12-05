@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Essentials &amp; Hardware Store | Chitkara University</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; font: 15px/1.55 system-ui, sans-serif; background: #f4f3ef; color: #1e293b; }
+    header { max-width: 980px; margin: 0 auto 20px; border-bottom: 3px solid #162a45; padding-bottom: 10px; }
+    .catalog { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 14px;
+      margin-bottom: 4px;
+    }
+    .card img { width: 100%; height: 155px; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 10px; }
+    .card h2 { margin: 0 0 6px; font-size: 1.08rem; color: #162a45; }
+    .card p { margin: 0 0 10px; color: #475569; font-size: 0.93rem; }
+    .price { display: inline-block; background: #0f766e; color: #ffffff; padding: 4px 10px; border-radius: 4px; font-weight: 700; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="margin: 0 0 4px; color: #162a45; font-size: 1.55rem;">Campus Tech &amp; Study Gear Exchange</h1>
+    <p style="margin: 0; color: #475569;">Box-model card layout with uniform borders, padding, and margin spacing</p>
+  </header>
+
+  <main class="catalog">
+    <article class="card">
+      <img src="assets/mech_keyboard.jpg" alt="Compact mechanical keyboard">
+      <h2>75% Mechanical Keyboard</h2>
+      <p>Tactile switches with compact USB-C layout for lab coding.</p>
+      <span class="price">Rs. 2,199</span>
+    </article>
+    <article class="card">
+      <img src="assets/product1.png" alt="Wireless coding mouse">
+      <h2>Wireless Coding Mouse</h2>
+      <p>Multi-device optical mouse with silent scroll wheel.</p>
+      <span class="price">Rs. 899</span>
+    </article>
+    <article class="card">
+      <img src="assets/product2.png" alt="USB-C multiport hub">
+      <h2>USB-C 6-in-1 Hub</h2>
+      <p>HDMI, Ethernet, and dual USB-A expansion for lab projectors.</p>
+      <span class="price">Rs. 1,149</span>
+    </article>
+    <article class="card">
+      <img src="assets/laptop_sleeve.jpg" alt="Padded 15-inch laptop sleeve">
+      <h2>15.6" Laptop Sleeve</h2>
+      <p>Water-resistant sleeve with zippered charger pocket.</p>
+      <span class="price">Rs. 649</span>
+    </article>
+    <article class="card">
+      <img src="assets/steel_bottle.jpg" alt="Insulated stainless steel bottle">
+      <h2>Insulated Steel Flask</h2>
+      <p>750 ml double-walled bottle for full-day lectures.</p>
+      <span class="price">Rs. 499</span>
+    </article>
+    <article class="card">
+      <img src="assets/notebook_pen.jpg" alt="Grid notebook and pen set">
+      <h2>Dot-Grid Lab Workbook</h2>
+      <p>Hardcover 160-page notebook for algorithm notes and sketches.</p>
+      <span class="price">Rs. 180</span>
+    </article>
+  </main>
+</body>
+</html>

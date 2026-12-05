@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Academic Dossier | Shiva Kumar Singh</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; font: 15px/1.6 system-ui, sans-serif; background: #f4f3ef; color: #1e293b; }
+    .dossier { max-width: 900px; margin: 0 auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; overflow: hidden; }
+    #dossier-header { background: #162a45; color: #ffffff; padding: 20px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    nav > a { color: #e2e8f0; text-decoration: none; margin-left: 14px; font-weight: 600; }
+    nav > a:hover { color: #5eead4; }
+    main { padding: 22px 24px; }
+    h2 { color: #162a45; font-size: 1.15rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; }
+    h2 + p { color: #334155; }
+    .record-note { background: #f1f5f9; padding: 8px 12px; border-radius: 4px; }
+    #enrollment-status { background: #ecfdf5; border-left: 4px solid #0f766e; color: #065f46; font-weight: 600; }
+    .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 12px 0 18px; }
+    .project-grid .project-card { border: 1px solid #cbd5e1; border-radius: 6px; padding: 14px; background: #f8fafc; }
+    .project-card img { width: 100%; height: 145px; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 8px; }
+    [data-term] { display: inline-block; background: #e0f2fe; color: #0369a1; font-size: 0.82rem; font-weight: 600; padding: 2px 8px; border-radius: 4px; }
+    a[target="_blank"] { color: #0f766e; font-weight: 600; }
+    .milestone-item ~ .milestone-item { border-top: 1px dashed #cbd5e1; padding-top: 8px; }
+    #advisor-endorsement { background: #f8fafc; border-top: 1px solid #cbd5e1; padding: 14px 24px; color: #475569; font-size: 0.9rem; }
+    @media (max-width: 700px) { .project-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="dossier">
+    <header id="dossier-header">
+      <div>
+        <h1 style="margin: 0; font-size: 1.45rem;">Shiva Kumar Singh</h1>
+        <small style="color: #cbd5e1;">Roll No. 2610990769 &middot; 2026 - 2030 Cohort</small>
+      </div>
+      <nav aria-label="Dossier links">
+        <a href="#profile">Profile</a>
+        <a href="#projects">Projects</a>
+        <a href="#milestones">Milestones</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="profile">
+        <h2>Academic Standing</h2>
+        <p>First-year B.E. Computer Science &amp; Engineering student focusing on C systems programming and web engineering.</p>
+        <p id="enrollment-status" class="record-note">Enrollment Active: Semester 1 Regular Batch (26CSE0106)</p>
+      </section>
+
+      <section id="projects">
+        <h2>Selected Coursework Builds</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="assets/hackathon_team.jpg" alt="Student hackathon team collaborating">
+            <span data-term="Autumn Sprint 2026">Team Build</span>
+            <h3 style="margin: 6px 0 4px;">Campus Helpdesk Prototype</h3>
+            <p style="margin: 0;">Multi-section accessibility support portal built with HTML5 landmarks.</p>
+          </article>
+          <article class="project-card">
+            <span data-term="Lab Track 2026">Individual Lab</span>
+            <h3 style="margin: 6px 0 4px;">Library Catalog Bulletin</h3>
+            <p style="margin: 0;">Three-mode CSS styled reference guide covering shelf locations and borrowing rules.</p>
+            <p style="margin: 8px 0 0;"><a href="https://github.com/shivasinghnagwanshi/IWT" target="_blank" rel="noopener noreferrer">View IWT Repository</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="milestones">
+        <h2>Semester Milestones</h2>
+        <p class="milestone-item">Completed HTML5 document outline, validation forms, and media integration.</p>
+        <p class="milestone-item">Finalist, Turing Block Autumn Web Accessibility Clinic (October 2026).</p>
+      </section>
+    </main>
+
+    <footer id="advisor-endorsement">
+      Academic Record Summary &middot; Department of CSE, Chitkara University
+    </footer>
+  </div>
+</body>
+</html>

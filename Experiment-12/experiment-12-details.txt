@@ -1,0 +1,4 @@
+Experiment 12 - CSS Selectors & Combinators
+Name: Shiva Kumar Singh | Roll No: 2610990769
+
+Used experiment-12.html to test different CSS selectors on a student dossier page: ID (#dossier-header, #enrollment-status), classes, child combinator (nav > a), adjacent sibling (h2 + p), general sibling (.milestone-item ~ .milestone-item), descendant rules, and attribute selectors ([data-term], a[target="_blank"]).

@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.65;
+  background-color: #f4f3ef;
+  color: #1e293b;
+}
+.bulletin-wrap {
+  max-width: 880px;
+  margin: 24px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+.bulletin-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+  margin-bottom: 16px;
+}
+.site-footer {
+  background-color: #162a45;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 14px 20px;
+  font-size: 0.9rem;
+  font-family: system-ui, sans-serif;
+}
