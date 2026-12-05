@@ -1,0 +1,6 @@
+Experiment 15 - Responsive Campus News Page
+Shiva Kumar Singh | 2610990769 | B.E. CSE
+
+Source: experiment-15.html
+
+Made a two-column Campus Chronicle layout using rem units, clamp() fluid heading sizes, percentage container widths, and @media breakpoints at 820px and 540px so columns stack cleanly on phones.

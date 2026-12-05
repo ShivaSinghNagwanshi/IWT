@@ -1,0 +1,4 @@
+Exp 14: Flexbox Cafeteria Menu
+Student: Shiva Kumar Singh | Roll No: 2610990769
+
+Built a Square One Cafeteria menu in experiment-14.html using CSS Flexbox (flex-wrap, gap, justify-content, and flex-direction: column on each dish card) with seven food and drink items from assets/.

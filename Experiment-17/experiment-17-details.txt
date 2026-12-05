@@ -1,0 +1,4 @@
+Exp 17 - CSS Transitions, Transforms & Animations
+Student: Shiva Kumar Singh | Roll No: 2610990769
+
+Created an events page in experiment-17.html with hover card lift (translateY), gentle image zoom on hover (scale), button color transitions, a pulsing status badge using @keyframes, and a prefers-reduced-motion media rule.

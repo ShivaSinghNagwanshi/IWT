@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annual Tech Symposium &amp; Robotics Expo 2026</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; font: 15px/1.6 system-ui, sans-serif; background: #0f172a; color: #f8fafc; }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .hero { background: #1e293b; border: 1px solid #334155; border-radius: 8px; overflow: hidden; margin-bottom: 22px; display: grid; grid-template-columns: 1.2fr 1fr; }
+    .hero-copy { padding: 24px; }
+    .hero img { width: 100%; height: 100%; min-height: 210px; object-fit: cover; display: block; }
+    .status-pill { display: inline-flex; align-items: center; gap: 8px; background: #134e4a; color: #99f6e4; padding: 4px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: #2dd4bf; animation: pulse 1.8s infinite; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.45); opacity: 0.55; } }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .event-card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; overflow: hidden; transition: transform 0.25s ease, border-color 0.25s ease; }
+    .event-card:hover { transform: translateY(-6px); border-color: #2dd4bf; }
+    .event-card img { width: 100%; height: 150px; object-fit: cover; display: block; transition: transform 0.35s ease; }
+    .event-card:hover img { transform: scale(1.05); }
+    .card-body { padding: 14px 16px; }
+    .card-body h2 { margin: 0 0 6px; font-size: 1.08rem; color: #f8fafc; }
+    .card-body p { margin: 0 0 10px; color: #cbd5e1; font-size: 0.92rem; }
+    .cta { display: inline-block; padding: 7px 14px; background: #0f766e; color: #ffffff; text-decoration: none; border-radius: 4px; font-weight: 600; transition: background-color 0.2s ease; }
+    .cta:hover { background: #14b8a6; color: #0f172a; }
+    @media (max-width: 760px) { .hero, .cards { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="status-pill"><span class="pulse-dot" aria-hidden="true"></span> Registrations Open</span>
+        <h1 style="margin: 12px 0 8px;">Annual Tech Symposium &amp; Robotics Expo 2026</h1>
+        <p style="color: #cbd5e1;">Two-day student technology showcase featuring coding sprints, hardware pitches, and keynote talks at Chitkara University.</p>
+      </div>
+      <img src="assets/event_banner.png" alt="Symposium auditorium hall">
+    </section>
+
+    <section class="cards">
+      <article class="event-card">
+        <img src="assets/auditorium_talk.jpg" alt="Engineering keynote speaker">
+        <div class="card-body">
+          <h2>Keynote Forum</h2>
+          <p>Industry talks on web standards and cloud tooling.</p>
+          <a class="cta" href="#top">Explore Track</a>
+        </div>
+      </article>
+      <article class="event-card">
+        <img src="assets/hackathon_team.jpg" alt="Students building software in team">
+        <div class="card-body">
+          <h2>Web Build Sprint</h2>
+          <p>Team frontend architecture and UI challenge.</p>
+          <a class="cta" href="#top">Explore Track</a>
+        </div>
+      </article>
+      <article class="event-card">
+        <img src="assets/robotics_workshop.jpg" alt="Hardware robotics prototype table">
+        <div class="card-body">
+          <h2>Robotics Arena</h2>
+          <p>Autonomous line followers and telemetry prototypes.</p>
+          <a class="cta" href="#top">Explore Track</a>
+        </div>
+      </article>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+Experiment 16: Pseudo-Classes & Pseudo-Elements
+Shiva Kumar Singh (2610990769) | 26CSE0106
+
+In experiment-16.html I built a sprint checklist using :hover, :checked + span strikethrough, :focus-within on the form card, CSS counters with ::before for numbered steps, and quote marks via ::before / ::after.

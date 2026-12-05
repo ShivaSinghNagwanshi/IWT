@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Square One Campus Cafeteria Menu | Chitkara University</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.55 system-ui, sans-serif; background: #f8f5ef; color: #27221d; }
+    header { background: #162a45; color: #ffffff; padding: 18px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; border-bottom: 4px solid #b45309; }
+    .menu-flex {
+      max-width: 1020px;
+      margin: 24px auto;
+      padding: 0 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+    .dish-card {
+      flex: 1 1 230px;
+      max-width: 300px;
+      background: #ffffff;
+      border: 1px solid #dfd7cb;
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .dish-card img { width: 100%; height: 155px; object-fit: cover; display: block; }
+    .dish-body { padding: 14px; }
+    .dish-body h2 { margin: 0 0 6px; font-size: 1.08rem; color: #162a45; }
+    .dish-body p { margin: 0; color: #57534e; font-size: 0.92rem; }
+    .dish-foot { padding: 10px 14px; border-top: 1px solid #eee8de; display: flex; justify-content: space-between; align-items: center; font-weight: 700; color: #b45309; }
+    footer { text-align: center; padding: 16px; color: #57534e; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 style="margin: 0; font-size: 1.45rem;">Square One Cafeteria</h1>
+      <small style="color: #cbd5e1;">Fresh student specials served daily</small>
+    </div>
+    <span>Open 08:00 AM - 08:30 PM</span>
+  </header>
+
+  <main class="menu-flex">
+    <article class="dish-card">
+      <img src="assets/dosa.jpg" alt="Masala Dosa with sambar and chutney">
+      <div class="dish-body"><h2>Masala Dosa</h2><p>Crisp rice crepe with potato filling, coconut chutney, and sambar.</p></div>
+      <div class="dish-foot"><span>South Counter</span><span>Rs. 70</span></div>
+    </article>
+    <article class="dish-card">
+      <img src="assets/sandwich.jpg" alt="Grilled vegetable cheese sandwich">
+      <div class="dish-body"><h2>Grilled Cheese Sandwich</h2><p>Toasted multigrain bread with bell peppers, sweet corn, and herbs.</p></div>
+      <div class="dish-foot"><span>Quick Bites</span><span>Rs. 65</span></div>
+    </article>
+    <article class="dish-card">
+      <img src="assets/rajma.jpg" alt="Rajma Chawal bowl">
+      <div class="dish-body"><h2>Rajma Chawal Bowl</h2><p>Slow-simmered kidney bean curry served over steamed basmati rice.</p></div>
+      <div class="dish-foot"><span>Meal Counter</span><span>Rs. 90</span></div>
+    </article>
+    <article class="dish-card">
+      <img src="assets/samosa_plate.jpg" alt="Warm spiced samosa plate">
+      <div class="dish-body"><h2>Crispy Samosa Duo</h2><p>Two pastry samosas paired with tamarind and mint chutneys.</p></div>
+      <div class="dish-foot"><span>Snacks</span><span>Rs. 35</span></div>
+    </article>
+    <article class="dish-card">
+      <img src="assets/masala_chai.jpg" alt="Cup of masala chai">
+      <div class="dish-body"><h2>Adrak Masala Chai</h2><p>Fresh brewed ginger and cardamom spiced tea.</p></div>
+      <div class="dish-foot"><span>Beverages</span><span>Rs. 20</span></div>
+    </article>
+    <article class="dish-card">
+      <img src="assets/cold_coffee.jpg" alt="Tall glass of cold coffee">
+      <div class="dish-body"><h2>Classic Cold Coffee</h2><p>Chilled espresso blended with milk and cocoa dusting.</p></div>
+      <div class="dish-foot"><span>Beverages</span><span>Rs. 65</span></div>
+    </article>
+    <article class="dish-card">
+      <img src="assets/coffee.jpg" alt="Hot filter coffee">
+      <div class="dish-body"><h2>Hot Espresso Latte</h2><p>Steamed milk poured over freshly brewed roast.</p></div>
+      <div class="dish-foot"><span>Beverages</span><span>Rs. 55</span></div>
+    </article>
+  </main>
+
+  <footer>Cafeteria Display &middot; Shiva Kumar Singh (2610990769)</footer>
+</body>
+</html>
