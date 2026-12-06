@@ -1,0 +1,6 @@
+Experiment 21 - Responsive Testing & Media Optimization
+Student: Shiva Kumar Singh (2610990769) | 26CSE0106
+
+Files: baseline/experiment-21-unoptimized.html, experiment-21.html, experiment-21.css, experiment-21-notes.md
+
+Rebuilt the baseline event page to stop horizontal scrolling on small screens, moved styles into experiment-21.css, added image width/height and lazy loading, and set preload="metadata" on video and audio tags.

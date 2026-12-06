@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2026 Optimized Event Portal | Chitkara University</title>
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="experiment-21.css">
+</head>
+<body>
+  <header>
+    <h1 style="margin: 0 0 4px; font-size: 1.5rem;">Chitkara TechFest 2026</h1>
+    <p style="margin: 0; color: #cbd5e1;">Responsive event portal with consolidated CSS and lazy media loading</p>
+  </header>
+
+  <main class="wrap">
+    <section class="hero-layout">
+      <div>
+        <h2 style="margin: 0 0 8px; color: #162a45;">Annual Engineering &amp; Coding Meet</h2>
+        <p style="margin: 0; color: #475569;">Two days of software build sprints, hardware workstation demos, and industry sessions across Turing Block and Exploretorium Hall.</p>
+      </div>
+      <picture>
+        <img src="assets/event_banner.png" width="738" height="327" fetchpriority="high" alt="Students gathered at TechFest keynote hall">
+      </picture>
+    </section>
+
+    <section class="gallery" aria-label="Event highlights">
+      <figure>
+        <img src="assets/auditorium_talk.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Keynote speaker addressing engineering audience">
+        <figcaption>Opening Keynote Talk</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/robotics_workshop.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Hardware robotics table">
+        <figcaption>Robotics Prototype Arena</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/hackathon_team.jpg" width="1280" height="719" loading="lazy" decoding="async" alt="Student hackathon team">
+        <figcaption>24-Hour Web Sprint</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/campus.png" width="693" height="442" loading="lazy" decoding="async" alt="Chitkara University main building">
+        <figcaption>Main Campus Venue</figcaption>
+      </figure>
+    </section>
+
+    <section class="media-grid">
+      <div>
+        <h2 style="margin: 0 0 8px; color: #162a45; font-size: 1.15rem;">Event Video Teaser</h2>
+        <video controls width="738" height="326" poster="assets/event_banner.png" preload="metadata">
+          <source src="assets/event_video.mp4" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
+      </div>
+      <div>
+        <h2 style="margin: 0 0 8px; color: #162a45; font-size: 1.15rem;">Campus Welcome Audio</h2>
+        <audio controls preload="metadata">
+          <source src="assets/campus_audio.wav" type="audio/wav">
+          Your browser does not support audio playback.
+        </audio>
+        <p style="margin: 12px 0 0; color: #475569; font-size: 0.92rem;">Hardware kit demonstrations supported using <code>assets/product1.png</code> station controllers.</p>
+      </div>
+    </section>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Track</th><th>Time</th><th>Venue</th></tr></thead>
+        <tbody>
+          <tr><td>UI &amp; Frontend Sprint</td><td>10:00 AM - 02:00 PM</td><td>Turing Lab 2</td></tr>
+          <tr><td>Hardware &amp; Robotics Expo</td><td>01:30 PM - 04:30 PM</td><td>Central Lawn</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>Responsive Event Portal &middot; Shiva Kumar Singh (2610990769)</footer>
+</body>
+</html>

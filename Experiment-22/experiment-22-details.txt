@@ -1,0 +1,6 @@
+Experiment 22: Static Portfolio for GitHub Pages
+Shiva Kumar Singh | Roll No: 2610990769
+
+Files: experiment-22-deployment-site/index.html, experiment-22-deployment-guide.md
+
+Packaged my portfolio site with relative links and local assets/ so it deploys cleanly from a GitHub repo root using GitHub Pages, and listed the push steps in the markdown guide.

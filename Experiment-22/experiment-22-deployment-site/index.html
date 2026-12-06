@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Static portfolio and IWT coursework index for Shiva Kumar Singh.">
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <title>Shiva Kumar Singh | CSE Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.6 system-ui, sans-serif; background: #f4f3ef; color: #1e293b; }
+    header { background: #162a45; color: #ffffff; padding: 18px 24px; border-bottom: 4px solid #0f766e; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 20px 16px; }
+    .topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; max-width: 920px; margin: 0 auto; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 16px; font-weight: 600; }
+    nav a:hover { color: #5eead4; }
+    .panel { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 18px 20px; margin-bottom: 18px; }
+    .hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; align-items: center; }
+    .hero img { width: 100%; height: 170px; object-fit: cover; border-radius: 4px; display: block; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .proj { border: 1px solid #e2e8f0; background: #f8fafc; border-radius: 4px; padding: 14px; }
+    .proj img { width: 100%; height: 140px; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 8px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+    .chips li { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 4px 10px; border-radius: 4px; font-size: 0.9rem; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 4px; overflow-x: auto; font-size: 0.88rem; }
+    button { background: #0f766e; color: #ffffff; border: none; padding: 7px 14px; border-radius: 4px; cursor: pointer; font-weight: 600; }
+    footer { text-align: center; padding: 16px; color: #475569; font-size: 0.9rem; }
+    @media (max-width: 720px) { .hero, .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div>
+        <strong style="font-size: 1.2rem;">Shiva Kumar Singh</strong>
+        <div style="color: #cbd5e1; font-size: 0.9rem;">B.E. CSE (2610990769) &middot; GitHub Pages Portfolio</div>
+      </div>
+      <nav aria-label="Portfolio links">
+        <a href="#overview">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Skills</a>
+        <a href="#deploy-cli">Publish</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="overview" class="panel hero">
+      <div>
+        <h1 style="margin: 0 0 8px; color: #162a45; font-size: 1.5rem;">Static Web Portfolio &amp; Coursework Archive</h1>
+        <p style="margin: 0; color: #475569;">Packaged with relative links and local assets so every HTML page and stylesheet renders directly from GitHub Pages root.</p>
+      </div>
+      <img src="assets/campus_walkway.jpg" alt="Chitkara University central campus walkway">
+    </section>
+
+    <section id="projects" class="panel">
+      <h2 style="margin: 0 0 12px; color: #162a45; font-size: 1.2rem;">Featured Lab Projects</h2>
+      <div class="grid-2">
+        <article class="proj">
+          <img src="assets/computer_lab.jpg" alt="Turing Block computing workstations">
+          <h3 style="margin: 0 0 4px;">Campus Helpdesk Directory</h3>
+          <p style="margin: 0; color: #475569;">Semantic HTML5 directory fixing layout alignment, contrast, and link validation issues.</p>
+        </article>
+        <article class="proj">
+          <h3 style="margin: 0 0 4px;">TechFest Responsive Portal</h3>
+          <p style="margin: 0; color: #475569;">Event landing page styled with consolidated CSS, lazy media attributes, and mobile grids.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="stack" class="panel">
+      <h2 style="margin: 0 0 10px; color: #162a45; font-size: 1.2rem;">Core Skills</h2>
+      <ul class="chips">
+        <li>HTML5 Landmarks</li>
+        <li>CSS3 Grid &amp; Flexbox</li>
+        <li>Bootstrap 5</li>
+        <li>C Programming</li>
+        <li>Git &amp; GitHub Pages</li>
+      </ul>
+    </section>
+
+    <section id="deploy-cli" class="panel">
+      <h2 style="margin: 0 0 8px; color: #162a45; font-size: 1.2rem;">GitHub Pages Commands</h2>
+      <pre id="gitCmds">git init
+git add index.html assets/
+git commit -m "Deploy static portfolio"
+git push -u origin main</pre>
+      <button type="button" onclick="document.getElementById('copyStatus').textContent='Commands ready for repository push.';">Copy Check</button>
+      <span id="copyStatus" style="margin-left: 10px; color: #0f766e; font-weight: 600;"></span>
+    </section>
+  </main>
+
+  <footer id="contact">
+    Shiva Kumar Singh &middot; <a href="mailto:shiva0769.becse26@chitkara.edu.in" style="color: #0f766e;">shiva0769.becse26@chitkara.edu.in</a> &middot; <a href="https://github.com/shivasinghnagwanshi/IWT" style="color: #0f766e;">GitHub</a>
+  </footer>
+</body>
+</html>
