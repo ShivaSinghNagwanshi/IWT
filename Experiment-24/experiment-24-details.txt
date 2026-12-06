@@ -1,0 +1,6 @@
+Experiment 24 - Chitkara CSE Tech Hub Mini Project
+Shiva Kumar Singh | Roll No: 2610990769 | 26CSE0106
+
+Files: experiment-24-capstone-project/index.html, experiment-24-notes.md
+
+Combined HTML5 landmarks, custom CSS variables, Bootstrap 5.3.3 grid and navbar components, lazy-loaded local images, and native form validation into one responsive student workshop portal.

@@ -1,0 +1,6 @@
+Exp 23 - Maintaining & Updating a Deployed Webpage
+Student: Shiva Kumar Singh (2610990769) | 26CSE0106
+
+Files: baseline/experiment-23-pre-maintenance.html, experiment-23-maintenance-site/index.html, experiment-23-notes.md
+
+Updated old 2025 timings to the current Batch A-C schedule, fixed the dead #resources anchor, turned the contact email into a mailto link, raised nav link contrast, added a skip link and focus rings, and made the tables scroll on mobile.
